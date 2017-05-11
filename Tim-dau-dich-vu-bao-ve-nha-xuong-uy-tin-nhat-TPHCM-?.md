@@ -24,7 +24,9 @@ Cam kết chịu trách nhiệm khi gặp sự cố.
 Bạn sẽ bắt đầu nhận thấy làm thế nào mà rất nhiều đơn vị bảo vệ hiện nay không cam kết đến cung dịch vụ của mình. Bạn hiểu vấn đề sẽ như thế nào nếu sự cố không mong muốn xảy ra.
 
 Và trong lúc bạn đang suy nghĩ về chúng tôi luôn cam kết đến cùng chất lượng dịch vụ của mình. khi sự cố xảy ra công ty làm việc trực tiếp khắc phục sự cố.( nếu đó thuộc về trách nhiệm bên chúng tôi)
+
 ![Dịch vụ bảo vệ nhà xưởng](http://i.imgur.com/0CmfQ47.jpg)
+
 
 Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ liên hệ với chúng tôi nhận được hỗ trợ tư vấn ngay lập tức. Nhân viên tiếp nhận thông tin sau đó đặt lịch hẹn với thời gian phù hợp nhất. Đội khảo sát thực tế kiểm tra mục tiêu lên kế hoạch làm việc tại mục tiêu sau đó trình bày tới khách hàng. Tất cả quy trình chỉ gói gọn trong 1-2 ngày.
 
