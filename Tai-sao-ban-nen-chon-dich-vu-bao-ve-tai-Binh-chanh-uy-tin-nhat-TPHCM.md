@@ -1,6 +1,6 @@
 Trong khi bạn đang đọc từng câu từng chữ của bài viết này thì Bình chánh hiện nay tập trung nhiều khu công nghiệp, xí nghiệp, doanh nghiệp tư nhân vì vậy việc cần đảm bảo an ninh đang là nhu cầu cấp thiết hiện nay. 
 
-Xuất phát từ nhu cầu thực tế **[bảo vệ ngày đêm HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** cung cấp gói dịch vụ bảo vệ tại bình chánh như: bảo vệ công ty, bảo vệ xí nghiệp, bảo vệ công trình, bảo vệ tòa nhà….v…..v
+Xuất phát từ nhu cầu thực tế ****[bảo vệ ngày đêm HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)**** cung cấp gói dịch vụ bảo vệ tại bình chánh như: bảo vệ công ty, bảo vệ xí nghiệp, bảo vệ công trình, bảo vệ tòa nhà….v…..v
 
 ![](http://i.imgur.com/tF2b9TO.jpg)
 
@@ -20,7 +20,7 @@ Hãy cho chúng tôi biết bạn cần điều gì nhất từ nhân viên bả
 
 Từng chút từng chút một, bạn sẽ nhận thấy nhân viên  có trách nhiệm với công việc vị trí phân công, tác phong làm việc ổn định, thái độ nhiệt tình đón tiếp khách hàng, hòa nhã lịch sự giải quyết vấn đề, khả năng nhận diện áp chế đối tượng khả nghi.
 
-Bạn sẽ bắt đầu nhận thấy làm thế nào mà **[Công ty bảo vệ chuyên nghiệp HCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** quy tụ nhân viên bảo vệ đạt chuẩn về chiều cao, năng động kết nối giữa các vị trí, bộ phận khác tại mục tiêu, luôn cẩn thận trong mọi tình huống trước nguy cơ tiềm ẩn.
+Bạn sẽ bắt đầu nhận thấy làm thế nào mà ****[Công ty bảo vệ chuyên nghiệp HCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)**** quy tụ nhân viên bảo vệ đạt chuẩn về chiều cao, năng động kết nối giữa các vị trí, bộ phận khác tại mục tiêu, luôn cẩn thận trong mọi tình huống trước nguy cơ tiềm ẩn.
 
 Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ hiểu những gì bạn mong muốn nhất cũng chính là thế mạnh mà công ty chúng tôi tập trung phát triển trong suốt thời gian qua.
 
@@ -33,6 +33,6 @@ Sẽ thế nào nếu bạn làm một điều rất đơn giản là hãy nhấ
 
 Và bạn càng lúc càng chăm chú, lo lắng không biết chúng tôi xử lý rắc rối như thế nào ? cám ơn bạn đã dành tình cảm đặc biệt tới chúng tôi.
 
-Và trong lúc bạn đang suy nghĩ về ban lãnh đạo **[Công ty bảo vệ an ninh](https://www.facebook.com/congtybaovedichvuanninh/)** tìm tòi phát hiện, đánh giá sự cố, tập trung giải quyết vấn đề là thế mạnh bảo vệ Việt Thăng Long luôn phấn đấu hướng tới. Chúng tôi hình thành và phát triển dựa trên mục tiêu khắc phục, nhận diện phòng ngừa sự cố.
+Và trong lúc bạn đang suy nghĩ về ban lãnh đạo ****[Công ty bảo vệ an ninh](https://www.facebook.com/congtybaovedichvuanninh/)**** tìm tòi phát hiện, đánh giá sự cố, tập trung giải quyết vấn đề là thế mạnh bảo vệ Việt Thăng Long luôn phấn đấu hướng tới. Chúng tôi hình thành và phát triển dựa trên mục tiêu khắc phục, nhận diện phòng ngừa sự cố.
 
 Và bạn sẽ càng lúc càng cảm thấy tuyệt vời hơn hãy để lại Email, cho chúng tôi biết nhiều hơn suy nghĩ của bạn. Hẹn gặp tại văn phòng làm việc của bạn ngay ngày mai.
