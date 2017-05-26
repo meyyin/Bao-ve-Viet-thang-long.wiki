@@ -2,7 +2,7 @@ Trong khi bạn đang đọc từng câu từng chữ của bài viết này th�
 
 Xuất phát từ nhu cầu thực tế ****[bảo vệ ngày đêm HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)**** cung cấp gói dịch vụ bảo vệ tại bình chánh như: bảo vệ công ty, bảo vệ xí nghiệp, bảo vệ công trình, bảo vệ tòa nhà….v…..v
 
-![](http://i.imgur.com/tF2b9TO.jpg)
+![](http://i.imgur.com/WK53Zqc.jpg)
 
 Bạn có rất nhiều thông tin về chất lượng dịch vụ tốt nhưng không biết sàng lọc thông tin như thế nào ?
 
