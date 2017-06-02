@@ -2,7 +2,7 @@
 
 Càng đọc tiếp, bạn sẽ càng nhận thấy vấn đề của mình. Chúng tôi giả định rằng bạn cần 2 nhân viên để đảm bảo an ninh xuyên suốt 24 h. tương đương mỗi vị trí 12h/ngày với mức lương hiện tại ít nhất 5 triệu/ vị trí. 
 
-
+![](http://i.imgur.com/WUz0DhK.jpg)
 
 Ok. Vậy tổng cộng một tháng tổng chi phí cho nhân viên nội bộ là 10 triệu/tháng.
 
@@ -28,6 +28,8 @@ Chẳng phải sẽ rất tuyệt nếu như bạn biết nhiều hơn lợi íc
 Bạn sẽ bắt đầu nhận thấy làm thế nào mà bạn có ngay nhân viên bảo vệ chất lượng chuyên nghiệp, được sử dụng dịch vụ bảo vệ chất lượng tốt giá hoàn toàn cạnh tranh trên thị trường, bạn hoàn toàn yên tâm về kinh nghiệm làm việc, khả năng xử lý tình huống linh hoạt khéo léo.
 
 Và trong lúc bạn đang suy nghĩ về bạn không phải chi quá nhiều nhưng hiệu quả duy trì tình hình an ninh, an toàn tại đơn vị bạn vượt ngoài sự mong đợi.
+
+![](http://i.imgur.com/nJyjMjG.jpg)
 
 Từng chút từng chút một, bạn sẽ nhận thấy bạn nhận được sự hỗ trợ nhiệt tình từ các chuyên viên tư vấn, đội khảo sát, phòng nghiệp vụ, phòng kỹ thuật nhằm giải quyết các vấn đề an ninh một cách triệt để nhất.
 
