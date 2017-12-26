@@ -1,6 +1,6 @@
 Rất nhiều thanh niên hiện nay không coi trọng nghề bảo vệ và họ cho rằng làm bảo vệ là nghề thấp kém trong xã hội. Với tư duy đó chắc hẳn không chỉ nằm trong suy nghĩ của giới trẻ mà còn trong suy nghĩ của nhiều người khác nữa.
 
-công ty **Bảo vệ ngày và đêm tại HCM** xin phân tích một vài lợi ích thực sự khi làm nghề bảo vệ.
+công ty **[Bảo vệ ngày và đêm tại HCM](https://github.com/meyyin/dich-vu-bao-ve-gia-re/wiki/Ban-da-biet-dich-vu-bao-ve-uy-tin-hien-nay)** xin phân tích một vài lợi ích thực sự khi làm nghề bảo vệ.
 
 ![](http://i.imgur.com/FUxqvSs.jpg)
 
@@ -18,7 +18,7 @@ Thứ hai được hưởng lương ngay trong thời gian đào tạo :
 
 Và trong lúc bạn đang suy nghĩ về cơ hội vừa học vừa hưởng lương ngay trong thời gian đào tạo nghe có vẻ thú vị đúng không ? 
 
-Đúng vậy ! Bạn sẽ bắt đầu nhận thấy làm thế nào mà trong thời gian đào tạo **Bảo vệ chuyên nghiệp tại TPHCM** thường xuyên bố trí bổ sung những ứng viên học việc, trải nghiệm thực tế tại mục tiêu. Bạn vừa có thời gian học hỏi kinh nghiệm từ đàn anh đi trước và vừa ứng dụng những gì đã học vào thực tế.
+Đúng vậy ! Bạn sẽ bắt đầu nhận thấy làm thế nào mà trong thời gian đào tạo **[Bảo vệ chuyên nghiệp tại TPHCM](https://github.com/meyyin/Bao-ve-Viet-thang-long/wiki/Ban-huong-loi-gi-khi-su-dung-dich-vu-bao-ve-Hung-Thang-Long)** thường xuyên bố trí bổ sung những ứng viên học việc, trải nghiệm thực tế tại mục tiêu. Bạn vừa có thời gian học hỏi kinh nghiệm từ đàn anh đi trước và vừa ứng dụng những gì đã học vào thực tế.
 
 OK. Những cống hiến của bạn được công ty ghi nhận và trả bằng tiền lương như những nhân viên chính thức.
 
@@ -43,5 +43,5 @@ Sẽ thế nào nếu bạn xác định đúng sứ mệnh nghề nghiệp giú
 
 Bạn có nhiều điều để cống hiến như cái tâm với nghề, tính kiên nhẫn, khả năng chịu đựng và điều quan trọng hơn bạn đem lại giá trị vô cùng lớn lao là bảo vệ an toàn tài sản, an toàn tính mạng cho người khác.
 
-Nếu bạn đã sẵn sàng ………ngoài sức tưởng tượng hãy liên hệ ngay với **Dịch vụ an ninh tại HCM** còn nữa vâng chúng tôi còn chia sẻ với bạn nhiều điều nữa.
+Nếu bạn đã sẵn sàng ………ngoài sức tưởng tượng hãy liên hệ ngay với **[Dịch vụ an ninh tại HCM](https://github.com/meyyin/Bao-ve-Viet-thang-long/wiki/Bat-mi-cach-chon-dich-vu-bao-ve-uy-tin-nhat-TPHCM)** còn nữa vâng chúng tôi còn chia sẻ với bạn nhiều điều nữa.
 
