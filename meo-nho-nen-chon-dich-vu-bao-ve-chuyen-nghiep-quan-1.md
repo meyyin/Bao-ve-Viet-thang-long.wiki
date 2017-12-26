@@ -1,7 +1,7 @@
 
 Quận 1 là khu trung tâm tài chính, trung tâm thương mại tập trung nhiều công ty doanh nghiệp hoạt động. Sự phát triển nhanh chóng quận 1 dẫn đến nhu cầu cần đảm bảo an ninh cho hoạt động kinh doanh thường ngày.
 
-Càng đọc tiếp, bạn sẽ càng nhận biết được xu hướng phát triển dịch vụ bảo vệ. vì vậy **[Công ty bảo vệ ngày đêm](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** cung cấp gói dịch vụ bảo vệ chuyên nghiệp tại quận 1 để tháo gỡ vấn đề an ninh và đồng hành phát triển cùng doanh nghiệp.
+Càng đọc tiếp, bạn sẽ càng nhận biết được xu hướng phát triển dịch vụ bảo vệ. vì vậy **Công ty bảo vệ ngày đêm** cung cấp gói dịch vụ bảo vệ chuyên nghiệp tại quận 1 để tháo gỡ vấn đề an ninh và đồng hành phát triển cùng doanh nghiệp.
 
 ![](http://i.imgur.com/WUz0DhK.jpg)
 
@@ -21,7 +21,7 @@ Và bạn sẽ càng lúc càng cảm thấy tuyệt vời hơn về nhân viên
 
 Ok. Các giai đoạn hoàn tất nhanh chóng trong 48h đồng hồ.
 
-Bây giờ **[Công ty bảo vệ chuyên nghiệp tại TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** muốn giúp bạn trải nghiệm cảm giác bạn không phải chờ đợi lâu bộ phận nhân sự triển khai nhân sự tại mục tiêu theo đúng kế hoạch lịch trình.
+Bây giờ **Công ty bảo vệ chuyên nghiệp tại TPHCM** muốn giúp bạn trải nghiệm cảm giác bạn không phải chờ đợi lâu bộ phận nhân sự triển khai nhân sự tại mục tiêu theo đúng kế hoạch lịch trình.
 
 Bạn có nhiều quyền lợi khi hợp tác với công ty chúng tôi.
 
@@ -33,13 +33,12 @@ Bạn sẽ rất quan tâm đến bạn được bồi thường hoặc không c
 
 Sẽ thế nào nếu bạn có lợi thế rất lớn không phải chi phí quá nhiều, không mất thời gian đào tạo quản lý, không phải bận tâm chi trả lương thưởng bảo hiểm….v…v
 
-![](http://i.imgur.com/nJyjMjG.jpg)
 
 Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ có ngay nhân sự chất lượng cao chỉ trong 48h đồng hồ. bạn chỉ làm một việc rất đơn giản là nhấc điện thoại lên và liên hệ ngay với đội ngũ nhân viên chúng tôi.
 
 Từng chút từng chút một, bạn sẽ nhận thấy điều tuyệt vời là bạn không phải quan tâm nhiều đến rắc rối hay vấn đề xảy ra hàng ngày. Bạn đã ủy quyền, bàn giao mọi vấn đề đến dịch vụ bảo vệ.
 
-Bạn có thấy rằng bạn có nhiều thời gian tập trung vào việc sinh nhiều giá trị còn **[Công ty bảo vệ an ninh tại TPHCM](https://www.facebook.com/congtybaovedichvuanninh/)** hoàn thành nhiệm vụ trên thế mạnh của riêng mình.
+Bạn có thấy rằng bạn có nhiều thời gian tập trung vào việc sinh nhiều giá trị còn **Công ty bảo vệ an ninh tại TPHCM** hoàn thành nhiệm vụ trên thế mạnh của riêng mình.
 
 
 
