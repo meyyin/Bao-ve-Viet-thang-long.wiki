@@ -1,4 +1,4 @@
-Để bắt nhịp với xu thế phát triển tại quận 9 **[bảo vệ ngày đêm TPHCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** cung cấp dịch vụ bảo vệ tại quận 9 nhằm hỗ trợ quý doanh nghiệp, khách hàng yên tâm, tập trung kinh doanh.
+Để bắt nhịp với xu thế phát triển tại quận 9 **bảo vệ ngày đêm TPHCM** cung cấp dịch vụ bảo vệ tại quận 9 nhằm hỗ trợ quý doanh nghiệp, khách hàng yên tâm, tập trung kinh doanh.
 
 Bạn đã từng sử dụng dịch vụ của chúng tôi hay đây là lần đầu tiên ?
 
@@ -16,7 +16,7 @@ Và bạn sẽ càng lúc càng cảm thấy tuyệt vời hơn về khả năng
 
 Bây giờ tôi muốn giúp bạn trải nghiệm cảm giác chương trình đào tạo nâng cao từng nhân viên là nhiệm vụ ưu tiên hàng đầu, cấp thiết. Nhằm đáp ứng tối đa nhu cầu khách hàng.
 
-Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ thấy **[Công ty bảo vệ chuyên nghiệp](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** tập huấn phát huy tính tự giác trong công việc, nâng cao hiệu suất làm việc, tinh thần tập trung đảm bảo an ninh tại mục tiêu trong bất cứ tình huống nào.
+Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ thấy **Công ty bảo vệ chuyên nghiệp** tập huấn phát huy tính tự giác trong công việc, nâng cao hiệu suất làm việc, tinh thần tập trung đảm bảo an ninh tại mục tiêu trong bất cứ tình huống nào.
 
 Bạn muốn nhân viên bảo vệ phục vụ tốt khách hàng của mình ?
 
@@ -36,7 +36,7 @@ Bạn sẽ rất quan tâm đến bạn có quyền thay đổi nhân sự khi b
 
 Và trong lúc bạn đang suy nghĩ về bạn không phải chi bất kỳ khoản chi phí nào khác ngoài số tiền trong hợp đồng. tất cả mớ bòng bong bạn ủy quyền cho chúng tôi rồi đúng không ?
 
-Từng chút từng chút một, bạn sẽ nhận thấy bạn không phải chịu trách nhiệm khi sự cố xảy ra **[Dịch vụ an ninh TPHCM](Https://www.facebook.com/congtybaovedichvuanninh/)** hoàn toàn chịu trách nhiệm  và chịu bồi thường thiệt hại trong thời gian 30 ngày.
+Từng chút từng chút một, bạn sẽ nhận thấy bạn không phải chịu trách nhiệm khi sự cố xảy ra **Dịch vụ an ninh TPHCM** hoàn toàn chịu trách nhiệm  và chịu bồi thường thiệt hại trong thời gian 30 ngày.
 
 Sẽ thế nào nếu bạn muốn biết thêm chi tiết về dịch vụ bạn liên hệ ngay nhận gói tư vấn, khảo sát mục tiêu miễn phí. Chúng tôi rất mong muốn hợp tác với bạn sớm hơn.
 
