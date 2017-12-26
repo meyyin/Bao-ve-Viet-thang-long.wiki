@@ -6,7 +6,7 @@ Bạn không tin tưởng vào bảng báo giá hiện nay ?
 Và bạn cần bảng báo giá cạnh tranh ngay bây giờ ?
 
 
-**[Dịch vụ bảo vệ ngày và đêm](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** hiểu thông tin tràn ngập trên internet hiện nay vậy làm thế nào để sàng lọc được thông tin hữu ích, có nhiều giá trị để đưa bạn đến quyết định đúng đắn.
+**Dịch vụ bảo vệ ngày và đêm** hiểu thông tin tràn ngập trên internet hiện nay vậy làm thế nào để sàng lọc được thông tin hữu ích, có nhiều giá trị để đưa bạn đến quyết định đúng đắn.
 
 ![](http://i.imgur.com/1lT9cMh.jpg)
 
@@ -22,7 +22,7 @@ Ok. Vấn đề này cũng không quá phức tạp bạn nên tham khảo nhi�
 Ok bạn đang phân vân không biết lựa chọn bảng báo giá nào tốt nhất ?
 
 Bạn có thấy rằng bảng báo giá tốt nhất được tính trên chất lượng dịch vụ và giá cả cạnh tranh nhất trên thị trường. 
-Bây giờ **[Cong ty bao ve chuyen nghiep tai TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** muốn giúp bạn trải nghiệm cảm giác việc của bạn là đánh giá xem công ty việt thăng long cung cấp dịch vụ có đảm bảo chất lượng hay không. 
+Bây giờ **Cong ty bao ve chuyen nghiep tai TPHCM** muốn giúp bạn trải nghiệm cảm giác việc của bạn là đánh giá xem công ty việt thăng long cung cấp dịch vụ có đảm bảo chất lượng hay không. 
 
 Chà ! Và bạn càng lúc càng chăm chú hơn khi gặp phải vấn đề nữa là làm thế nào đánh giá công ty cung cấp dịch vụ bảo vệ chất lượng. 
 
@@ -34,12 +34,12 @@ Và trong lúc bạn đang suy nghĩ về thái độ làm việc tinh thần t�
 
 Bạn sẽ rất quan tâm đến khả năng nhận diện tội phạm trong nhiều tình huống khác nhau, khả năng áp chế đối tượng trong tình huống đặc biệt.
 
-![](http://i.imgur.com/nJyjMjG.jpg)
+
 
 + Sẽ thế nào nếu bạn biết sự khác biệt luôn là tiêu chí để chúng tôi phấn đấu cung cấp giá trị cốt lõi tới khách hàng
 Từng chút từng chút một, bạn sẽ nhận thấy chúng tôi cam kết đến cùng chất lượng dịch vụ của mình. Chúng tôi hoàn toàn tin tưởng vào chất lượng dịch vụ mình cung cấp. và sẵn sàng cam kết khi xảy ra sự cố hoặc bất kỳ rủi ro nào khác.
 
-Chẳng phải sẽ rất tuyệt nếu như khi có sự cố **[Cong ty bao ve an ninh TPHCM](https://www.facebook.com/congtybaovedichvuanninh/)** hoàn toàn chịu trách nhiệm và tiến hành bồi thường trong vòng 30 ngày.
+Chẳng phải sẽ rất tuyệt nếu như khi có sự cố **Cong ty bao ve an ninh TPHCM** hoàn toàn chịu trách nhiệm và tiến hành bồi thường trong vòng 30 ngày.
 
 Rất mong hợp tác với bạn trong thời gian sớm nhất. hãy liên hệ với chúng tôi nhận thêm nhiều ưu đãi khác.
 
