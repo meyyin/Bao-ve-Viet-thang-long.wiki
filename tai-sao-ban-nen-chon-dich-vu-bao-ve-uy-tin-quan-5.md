@@ -1,6 +1,6 @@
 
 
-Bây giờ **[bảo vệ ngày và đêm HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** muốn giúp bạn trải nghiệm cảm giác nhữn lợi ích bạn nhận được khi chọn dịch vụ bảo vệ uy tín.
+Bây giờ **bảo vệ ngày và đêm HCM** muốn giúp bạn trải nghiệm cảm giác nhữn lợi ích bạn nhận được khi chọn dịch vụ bảo vệ uy tín.
 
 ![](http://i.imgur.com/N7ifVht.jpg)
 
@@ -26,7 +26,7 @@ Sẽ thế nào nếu bạn không cần quan tâm ngày lễ, tết nhân sự 
 
 Và trong lúc bạn đang suy nghĩ về một nỗi lo kinh điển nhất của tất cả các ông chủ doanh nghiệp là lương thưởng, các khoản chế độ phúc lợi.
 
-Chẳng phải sẽ rất tuyệt nếu như **[Bảo vệ chuyên nghiệp tại HCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** chịu hoàn toàn mọi trách nhiệm liên quan tới lương thưởng và các khoản phúc lợi xã hội khác như bảo hiểm thất nghiệp, bảo hiểm y tế, bảo hiểm, tai nạn…….và các khoản chế độ phúc lợi khác như thưởng lễ tết….v…..v
+Chẳng phải sẽ rất tuyệt nếu như **Bảo vệ chuyên nghiệp tại HCM** chịu hoàn toàn mọi trách nhiệm liên quan tới lương thưởng và các khoản phúc lợi xã hội khác như bảo hiểm thất nghiệp, bảo hiểm y tế, bảo hiểm, tai nạn…….và các khoản chế độ phúc lợi khác như thưởng lễ tết….v…..v
 
 + Bạn được yêu cầu bồi thường thiệt hại (nếu có)
 
@@ -34,7 +34,6 @@ Bạn sẽ bắt đầu nhận thấy làm thế nào nếu bạn sử dụng h�
 
 Và bạn càng lúc càng chăm chú hơn khi bạn sử dụng dịch vụ từ công ty chúng tôi bạn hoàn toàn yên tâm khi sự cố xảy ra công ty hoàn toàn chịu trách nhiệm nếu lỗi do hoàn toàn nhân viên bảo vệ gây ra.
 
-![](http://i.imgur.com/nJyjMjG.jpg)
 
 Và bạn sẽ càng lúc càng cảm thấy tuyệt vời hơn về kết quả là bạn hoàn toàn được bồi thường thiệt hại trong thời gian sớm nhất là 30 ngày kể từ ngày xảy ra sự cố.
 
@@ -46,7 +45,7 @@ Còn bạn thì sao ?
 
 Những lợi ích bên trên đây có thực hữu ích đến doanh nghiệp của bạn ?
 
-Trong khi bạn đang đọc từng câu từng chữ của bài viết này hãy liên hệ đến **[Dịch vụ an ninh HCM](https://www.facebook.com/congtybaovedichvuanninh/)** để nhận thêm nhiều gói dịch vụ hỗ trợ không tính phí khác. Chúng tôi rất sẵn sàng phục vụ bạn tốt nhất.
+Trong khi bạn đang đọc từng câu từng chữ của bài viết này hãy liên hệ đến **Dịch vụ an ninh HCM** để nhận thêm nhiều gói dịch vụ hỗ trợ không tính phí khác. Chúng tôi rất sẵn sàng phục vụ bạn tốt nhất.
 
 
 
