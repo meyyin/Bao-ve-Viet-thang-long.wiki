@@ -1,6 +1,6 @@
 Rất nhiều thanh niên hiện nay không coi trọng nghề bảo vệ và họ cho rằng làm bảo vệ là nghề thấp kém trong xã hội. Với tư duy đó chắc hẳn không chỉ nằm trong suy nghĩ của giới trẻ mà còn trong suy nghĩ của nhiều người khác nữa.
 
-[Bảo vệ ngày và đêm tại HCM ](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/) xin phân tích một vài lợi ích thực sự khi làm nghề bảo vệ.
+công ty **Bảo vệ ngày và đêm tại HCM** xin phân tích một vài lợi ích thực sự khi làm nghề bảo vệ.
 
 ![](http://i.imgur.com/FUxqvSs.jpg)
 
@@ -18,7 +18,7 @@ Thứ hai được hưởng lương ngay trong thời gian đào tạo :
 
 Và trong lúc bạn đang suy nghĩ về cơ hội vừa học vừa hưởng lương ngay trong thời gian đào tạo nghe có vẻ thú vị đúng không ? 
 
-Đúng vậy ! Bạn sẽ bắt đầu nhận thấy làm thế nào mà trong thời gian đào tạo **[Bảo vệ chuyên nghiệp tại TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** thường xuyên bố trí bổ sung những ứng viên học việc, trải nghiệm thực tế tại mục tiêu. Bạn vừa có thời gian học hỏi kinh nghiệm từ đàn anh đi trước và vừa ứng dụng những gì đã học vào thực tế.
+Đúng vậy ! Bạn sẽ bắt đầu nhận thấy làm thế nào mà trong thời gian đào tạo **Bảo vệ chuyên nghiệp tại TPHCM** thường xuyên bố trí bổ sung những ứng viên học việc, trải nghiệm thực tế tại mục tiêu. Bạn vừa có thời gian học hỏi kinh nghiệm từ đàn anh đi trước và vừa ứng dụng những gì đã học vào thực tế.
 
 OK. Những cống hiến của bạn được công ty ghi nhận và trả bằng tiền lương như những nhân viên chính thức.
 
@@ -38,11 +38,10 @@ Thứ tư cống hiến giá trị :
 
 Từng chút từng chút một, bạn sẽ nhận thấy công ty thường có chương trình giao lưu học tập giữa các đội, các mục tiêu giúp bạn hiểu rõ hơn về sứ mệnh của nhân viên bảo vệ.
 
-![](http://i.imgur.com/nJyjMjG.jpg)
 
 Sẽ thế nào nếu bạn xác định đúng sứ mệnh nghề nghiệp giúp bạn trải qua những khó khăn nghề nghiệp từ đó đi đến con đường thành công do chính mình tạo ra.
 
 Bạn có nhiều điều để cống hiến như cái tâm với nghề, tính kiên nhẫn, khả năng chịu đựng và điều quan trọng hơn bạn đem lại giá trị vô cùng lớn lao là bảo vệ an toàn tài sản, an toàn tính mạng cho người khác.
 
-Nếu bạn đã sẵn sàng ………ngoài sức tưởng tượng hãy liên hệ ngay với **[Dịch vụ an ninh tại HCM](https://www.facebook.com/congtybaovedichvuanninh/)** còn nữa vâng chúng tôi còn chia sẻ với bạn nhiều điều nữa.
+Nếu bạn đã sẵn sàng ………ngoài sức tưởng tượng hãy liên hệ ngay với **Dịch vụ an ninh tại HCM** còn nữa vâng chúng tôi còn chia sẻ với bạn nhiều điều nữa.
 
