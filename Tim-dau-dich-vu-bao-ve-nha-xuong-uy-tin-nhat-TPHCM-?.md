@@ -1,5 +1,5 @@
 ![Dịch vụ bảo vệ 113](http://i.imgur.com/1lT9cMh.jpg)
-Bạn có thấy rằng **[Bảo vệ ngày đêm TPHCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** ra đời và cống hiến phục vụ khách hàng hơn 10 năm. kinh nghiệm thâm niên trong ngành với tinh thần học hỏi, sáng tạo những giải pháp mới, cách làm mới, kết hợp với những tiến bộ khoa học kỹ thuật chúng tôi luôn cố gắng nâng cao chất lượng để hoàn thiện chất lượng dịch vụ của mình ngày càng tốt hơn. 
+Bạn có thấy rằng **Bảo vệ ngày đêm TPHCM** ra đời và cống hiến phục vụ khách hàng hơn 10 năm. kinh nghiệm thâm niên trong ngành với tinh thần học hỏi, sáng tạo những giải pháp mới, cách làm mới, kết hợp với những tiến bộ khoa học kỹ thuật chúng tôi luôn cố gắng nâng cao chất lượng để hoàn thiện chất lượng dịch vụ của mình ngày càng tốt hơn. 
 
 
 Càng đọc tiếp, bạn sẽ càng nhận thấy vấn đề của mình được giải quyết nhanh chóng. Với sứ mệnh tạo ra sự khác biệt cung cấp dịch vụ, công ty vạch ra kế hoạch chiến lược tầm nhìn, Ngay từ khi bắt đầu thành lập. 
@@ -10,7 +10,7 @@ Sẽ thế nào nếu trong giai đoạn đầu phát triển chúng tôi tập 
 
 Bạn sẽ rất quan tâm đến kết quả thật không ngờ gói dịch vụ của chúng tôi được khách hàng tin tưởng ủng hộ, lựa chọn. Rất nhiều khách hàng đồng hành ủng hộ chúng tôi trong suốt thời gian qua. Hiện tại chúng tôi cung cấp rất nhiều gói dịch vụ nhà xưởng khác nhau tại TPHCM. 
 
-Và bạn càng lúc càng chăm chú hơn quy mô **[Bao ve chuyen nghiep tai TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** hoạt động trên khắp thành phố, tỉnh thành lân cận. Quy chế công ty luôn khắt khe. Toàn bộ nhân viên kỷ luật tốt.
+Và bạn càng lúc càng chăm chú hơn quy mô **Bao ve chuyen nghiep tai TPHCM** hoạt động trên khắp thành phố, tỉnh thành lân cận. Quy chế công ty luôn khắt khe. Toàn bộ nhân viên kỷ luật tốt.
 
 Chẳng phải sẽ rất tuyệt nếu như nhân viên được đào tạo huấn luyện chuyên nghiệp, kỹ năng võ thuật tốt. Tác phong làm việc nhanh nhẹn, linh hoạt khả năng ứng biến mọi tình huống. Tập thể đoàn kết, nhân viên nhiệt tình cởi mở giao tiếp khách hàng. Nghiêm túc trong công việc sẵn sàng ứng phó tình huống khẩn cấp.
 
@@ -25,12 +25,10 @@ Bạn sẽ bắt đầu nhận thấy làm thế nào mà rất nhiều đơn v�
 
 Và trong lúc bạn đang suy nghĩ về chúng tôi luôn cam kết đến cùng chất lượng dịch vụ của mình. khi sự cố xảy ra công ty làm việc trực tiếp khắc phục sự cố.( nếu đó thuộc về trách nhiệm bên chúng tôi)
 
-![Dịch vụ bảo vệ nhà xưởng](http://i.imgur.com/0CmfQ47.jpg)
-
 
 Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ liên hệ với chúng tôi nhận được hỗ trợ tư vấn ngay lập tức. Nhân viên tiếp nhận thông tin sau đó đặt lịch hẹn với thời gian phù hợp nhất. Đội khảo sát thực tế kiểm tra mục tiêu lên kế hoạch làm việc tại mục tiêu sau đó trình bày tới khách hàng. Tất cả quy trình chỉ gói gọn trong 1-2 ngày.
 
-Sau khi trình bày giải pháp tới khách hàng **[Dich vu an ninh tai HCM](https://www.facebook.com/congtybaovedichvuanninh/)** tiếp nhận thông tin phản hồi. sau đó tham mưu lãnh đạo đưa ra giải pháp cuối cùng.  Bố trí nhân viên nhận mục tiêu thực tế.
+Sau khi trình bày giải pháp tới khách hàng **Dich vu an ninh tai HCM** tiếp nhận thông tin phản hồi. sau đó tham mưu lãnh đạo đưa ra giải pháp cuối cùng.  Bố trí nhân viên nhận mục tiêu thực tế.
 
 Từng chút từng chút một, bạn sẽ nhận thấy khi triển khai nếu quý khách hàng không hài lòng với nhân viên bạn có thể yêu cầu thay đổi nhân sự ngay mà không cần nêu lý do.
 Chúng tôi rất vui cùng hợp tác với quý khách hàng.
