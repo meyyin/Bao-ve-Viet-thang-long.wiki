@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/WUz0DhK.jpg)
 
-Từng chút từng chút một, bạn sẽ nhận thấy tính phức tạp của trường học, nỗi lo của các bậc phụ huynh, hiểu được nỗi khó khăn của ban giám hiệu nhà trường. Để giúp tình hình an ninh tại trường học tốt hơn **[Bao ve ngay dem tai HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** xin giới thiệu gói dịch vụ bảo vệ trường học uy tín chất lượng hàng đầu tại TPHCM hiện nay. 
+Từng chút từng chút một, bạn sẽ nhận thấy tính phức tạp của trường học, nỗi lo của các bậc phụ huynh, hiểu được nỗi khó khăn của ban giám hiệu nhà trường. Để giúp tình hình an ninh tại trường học tốt hơn **Bao ve ngay dem tai HCM** xin giới thiệu gói dịch vụ bảo vệ trường học uy tín chất lượng hàng đầu tại TPHCM hiện nay. 
 
 Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ  HIỂU Bảo vệ chúng tôi đáp ứng yêu cầu chuyên môn cao.
 
@@ -12,7 +12,7 @@ Sẽ thế nào nếu bạn chọn dịch vụ bảo vệ trường học của 
 
 Chẳng phải sẽ rất tuyệt nếu như Công ty tập trung mời những cố vấn cao cấp từng làm việc tại cơ quan an ninh, quân đội có nhiều kinh nghiệm trong việc đảm bảo an ninh, an toàn. Khả năng giải quyết xử lý tình huống tốt trong nhiều trường hợp khó khăn. 
 
-Và bạn càng lúc càng chăm chú hơn **[Cong ty bao ve chuyen nghiep TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** có đội ngũ Cán bộ Lãnh đạo tâm huyết, yêu nghề hết mình trong công việc, am hiểu pháp luật. Đặc biệt có khả năng dẫn dắt doanh nghiệp phát triển. Với tầm nhìn chiến lược dài hạn tập trung đào tạo phát triển nguồn nhân lực chất lượng cao.
+Và bạn càng lúc càng chăm chú hơn **Cong ty bao ve chuyen nghiep TPHCM** có đội ngũ Cán bộ Lãnh đạo tâm huyết, yêu nghề hết mình trong công việc, am hiểu pháp luật. Đặc biệt có khả năng dẫn dắt doanh nghiệp phát triển. Với tầm nhìn chiến lược dài hạn tập trung đào tạo phát triển nguồn nhân lực chất lượng cao.
 
 Và bạn sẽ càng lúc càng cảm thấy tuyệt vời hơn về đội ngũ bảo vệ: Đội ngũ nhân viên bảo vệ được tuyển chọn, đào tạo chuẩn hóa kỹ lưỡng, ưu tiên ứng viên dày dặn kinh nghiệm trong hoạt động bảo vệ, hoặc đã tưng làm việc tại các cơ quan an ninh, bộ đội xuất ngũ. Nhân viên trải qua nhiều kháo huấn luyện từ các khóa từ cơ bản tới nâng cao.  Nhân viên bảo vệ đảm bảo khả năng hoàn thành nhiệm vụ trong mọi tình huống.
 
@@ -23,12 +23,9 @@ Bạn có thấy rằng chính sách Công ty đãi ngộ toàn thể nhân viê
 Trong khi bạn đang đọc từng câu từng chữ của bài viết này công ty chúng tôi luôn đảm bảo nhân viên được làm việc trong môi trường năng động chuyên nghiệp, môi trường làm việc cạnh tranh công bằng. Chúng tôi không ngừng nâng cao hiệu quả công việc giảm thiểu chi phí nhằm cải thiện mức lương hiện nay. Đảm bảo nhu cầu sinh hoạt, tinh thần thoải mái làm việc tại công ty. 
 
 
-![](http://i.imgur.com/nJyjMjG.jpg)
-
-
 Những Lợi ích đối với khách hàng đạt được.
 
-Bây giờ **[Công ty bảo vệ an ninh HCM](https://www.facebook.com/congtybaovedichvuanninh/)** muốn giúp bạn trải nghiệm cảm giác Bạn có thể sở hữu bảo vệ chất lượng cao ngay trong ngày. Bạn không phải mất quá nhiều thời gian đào tạo nhân sự, chi phí đồng phục, công cụ dụng cụ chuyên nghiệp. 
+Bây giờ **Công ty bảo vệ an ninh HCM** muốn giúp bạn trải nghiệm cảm giác Bạn có thể sở hữu bảo vệ chất lượng cao ngay trong ngày. Bạn không phải mất quá nhiều thời gian đào tạo nhân sự, chi phí đồng phục, công cụ dụng cụ chuyên nghiệp. 
 
 Càng đọc tiếp, bạn sẽ càng nhận thấy vấn đề của mình được giải quyết bạn cũng không phải quá đau đầu về quản lý nhân sự, tuyển dụng nhân sự hay lo lắng thiếu hụt nhân sự dịp lễ tết.
 
