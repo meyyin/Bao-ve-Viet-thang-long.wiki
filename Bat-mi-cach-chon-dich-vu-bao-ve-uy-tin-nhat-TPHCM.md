@@ -32,8 +32,6 @@ Bạn sẽ bắt đầu nhận thấy làm thế nào mà bạn đang thắc m�
 
 Bạn sẽ rất quan tâm đến bạn có quyền thay đổi nhân sự khi bạn không hoàn toàn hài lòng thời gian thay đổi nhân sự khác trong 24h. và tất nhiên bạn không cần giải thích tại sao bạn cần thay đổi nhân sự.
 
-![](http://i.imgur.com/nJyjMjG.jpg)
-
 Và trong lúc bạn đang suy nghĩ về bạn không phải chi bất kỳ khoản chi phí nào khác ngoài số tiền trong hợp đồng. tất cả mớ bòng bong bạn ủy quyền cho chúng tôi rồi đúng không ?
 
 Từng chút từng chút một, bạn sẽ nhận thấy bạn không phải chịu trách nhiệm khi sự cố xảy ra **Dịch vụ an ninh TPHCM** hoàn toàn chịu trách nhiệm  và chịu bồi thường thiệt hại trong thời gian 30 ngày.
