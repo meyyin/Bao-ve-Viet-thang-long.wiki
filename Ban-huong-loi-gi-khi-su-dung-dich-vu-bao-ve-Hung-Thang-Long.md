@@ -6,7 +6,7 @@ Bạn mong muốn nhận được nhiều hơn những gì mà hợp đồng th�
 
 + Chất lượng dịch vụ ổn định :
 
-Và bạn sẽ càng lúc càng cảm thấy tuyệt vời hơn hợp tác với **[Công ty bảo vệ ngày đêm](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** bạn hoàn toàn yên tâm về chất lượng dịch vụ do bên công ty cung cấp. Chất lượng dịch vụ đến từ nhiều yếu tố và điều then chốt là nhân viên bảo vệ đủ tiêu chuẩn nghề nghiệp để tác nghiệp đảm bảo mục tiêu được an toàn trước sự cố đáng tiếc có thể xảy ra.
+Và bạn sẽ càng lúc càng cảm thấy tuyệt vời hơn hợp tác với **Công ty bảo vệ ngày đêm** bạn hoàn toàn yên tâm về chất lượng dịch vụ do bên công ty cung cấp. Chất lượng dịch vụ đến từ nhiều yếu tố và điều then chốt là nhân viên bảo vệ đủ tiêu chuẩn nghề nghiệp để tác nghiệp đảm bảo mục tiêu được an toàn trước sự cố đáng tiếc có thể xảy ra.
 
 ![](http://i.imgur.com/0CmfQ47.jpg)
 
@@ -26,7 +26,7 @@ Bạn sẽ bắt đầu nhận thấy làm thế nào mà hai thế mạnh đư�
 
 + Bảo đảm an toàn :
 
-Bạn sẽ rất quan tâm đến **[Công ty bảo vệ chuyên nghiệp tại TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** phân công nhân viên bảo vệ thường xuyên kiểm tra tình hình an ninh khu vực được phân công kịp thời phát hiện và có biện pháp ngăn chặn hiệu quả sự cố an ninh có thể xảy ra.
+Bạn sẽ rất quan tâm đến **Công ty bảo vệ chuyên nghiệp tại TPHCM** phân công nhân viên bảo vệ thường xuyên kiểm tra tình hình an ninh khu vực được phân công kịp thời phát hiện và có biện pháp ngăn chặn hiệu quả sự cố an ninh có thể xảy ra.
 
 Và trong lúc bạn đang suy nghĩ về tình hình tại thực tế nhân viên bảo vệ thường xuyên báo cáo về ban chỉ huy sẵn sàng gọi hỗ trợ khi sự cố xảy ra. Kiểm tra kỹ xe ra vào công ty và đối tượng khả nghi lợi dụng cơ hội trà trộn vào khu vực mục tiêu.
 
@@ -42,5 +42,5 @@ Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ hiểu nh
 
 Từng chút từng chút một, bạn sẽ nhận thấy công việc quản lý điều hành nhân sự là việc đau đầu khó giải quyết nhất của hầu hết những nhà quản lý. Bạn hoàn toàn yên tâm khi công việc này không thuộc về bạn.
 
-Sẽ thế nào nếu bạn chuyển tất cả những rắc rối khó khăn nhất liên quan đến nhân sự về **[Công ty bảo vệ an ninh tại TPHCM](https://www.facebook.com/congtybaovedichvuanninh/)** bạn không phải quan tâm bổ sung nhân sự thiếu hụt….v……v và hàng tá các vấn đề khác.
+Sẽ thế nào nếu bạn chuyển tất cả những rắc rối khó khăn nhất liên quan đến nhân sự về **Công ty bảo vệ an ninh tại TPHCM** bạn không phải quan tâm bổ sung nhân sự thiếu hụt….v……v và hàng tá các vấn đề khác.
 
