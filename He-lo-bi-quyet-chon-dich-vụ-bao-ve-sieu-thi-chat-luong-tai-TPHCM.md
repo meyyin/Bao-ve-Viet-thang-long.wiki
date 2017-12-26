@@ -1,5 +1,5 @@
 
-Thế giới mua sắm luôn là nơi nhộn nhịp và lưu lượng người đến mua sắm rất đông. Với nhiều mặt hàng chủng loại vậy làm thế nào để bảo đảm an ninh mức tốt nhất. Để giải quyết bài toán này **[Bao ve ngay va dem tai HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** cung cấp dịch vụ bảo vệ tại siêu thị nhằm tháo gỡ khó khăn của quý khách hàng.
+Thế giới mua sắm luôn là nơi nhộn nhịp và lưu lượng người đến mua sắm rất đông. Với nhiều mặt hàng chủng loại vậy làm thế nào để bảo đảm an ninh mức tốt nhất. Để giải quyết bài toán này **Bao ve ngay va dem tai HCM** cung cấp dịch vụ bảo vệ tại siêu thị nhằm tháo gỡ khó khăn của quý khách hàng.
 
 ![](http://i.imgur.com/WK53Zqc.jpg)
 
@@ -18,7 +18,7 @@ Và bạn sẽ càng lúc càng cảm thấy tuyệt vời hơn về duy trì n�
 
 - Nhiệm vụ bảo vệ cửa dành cho khách hàng mua sắm.
 
-Bây giờ **[Bảo vệ chuyên nghiệp tại TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** muốn giúp bạn trải nghiệm cảm giác đảm bảo an ninh khu vực mua sắm, an toàn tài sản, vật tư, trang thiết bị. nhắc nhở khách hàng xếp hàng, chờ thanh toán đúng nơi quy định.
+Bây giờ **Bảo vệ chuyên nghiệp tại TPHCM** muốn giúp bạn trải nghiệm cảm giác đảm bảo an ninh khu vực mua sắm, an toàn tài sản, vật tư, trang thiết bị. nhắc nhở khách hàng xếp hàng, chờ thanh toán đúng nơi quy định.
 
 Nhắc nhở khách hàng lấy và trả vật dụng mua hàng như xe đẩy, giỏ đúng nơi quy định.
 
@@ -43,12 +43,11 @@ Bạn sẽ rất quan tâm đến khi xuất hàng hóa ra khỏi cửa nhân vi
 Không cho bất cứ vật dụng hàng hóa nào ra khỏi cửa siêu thị khi không hợp lệ.
 
 
-![](http://i.imgur.com/nJyjMjG.jpg)
 
 -Nhiệm vụ bảo vệ giữ xe.
 
 Bạn có thấy rằng hướng dẫn khách hàng đậu xe đúng khu vực quy định, ghi thẻ xe cho khách hàng nhắc nhở khách hàng cẩn thận với những tài sản trên xe.
 
-Sẽ thế nào nếu bạn BIẾT **[Dịch vụ an ninh TPHCM](Https://www.facebook.com/congtybaovedichvuanninh/)** thực hiện tốt công tác kiểm tra an toàn lao động, PCCC. Phối hợp với lực lượng chữa cháy chuyên nghiệp lập phương án PCCC, huấn luyện PCCC, cứu hộ và cứu nạn cho lực lượng chữa cháy cơ sở, tham gia khắc phục hậu quả khi có sự cố xảy ra.
+Sẽ thế nào nếu bạn BIẾT **Dịch vụ an ninh TPHCM** thực hiện tốt công tác kiểm tra an toàn lao động, PCCC. Phối hợp với lực lượng chữa cháy chuyên nghiệp lập phương án PCCC, huấn luyện PCCC, cứu hộ và cứu nạn cho lực lượng chữa cháy cơ sở, tham gia khắc phục hậu quả khi có sự cố xảy ra.
 
 Lập biên bản bàn giao và báo cáo định kỳ theo yêu cầu của hai bên.
