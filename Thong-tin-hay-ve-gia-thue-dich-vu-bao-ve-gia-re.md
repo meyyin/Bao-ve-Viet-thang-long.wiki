@@ -1,4 +1,4 @@
-**[Bảo vệ ngày đêm TPHCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** xin cung cấp bảng báo giá đến bạn tham khảo để tiết kiệm thời gian công sức của bạn khi hợp tác với đơn vị bảo vệ.
+công ty **Bảo vệ ngày đêm TPHCM** xin cung cấp bảng báo giá đến bạn tham khảo để tiết kiệm thời gian công sức của bạn khi hợp tác với đơn vị bảo vệ.
 
 ![](http://i.imgur.com/K4uIiaU.jpg)
 
@@ -20,7 +20,7 @@ Bạn không mất chi phí quá nhiều để mua và chi trả lương thưở
 
 Bạn không phải đau đầu quản lý, điều hành nhân sự.
 
-Bạn sẽ bắt đầu nhận thấy làm thế nào mà **[Công ty bảo vệ chuyên nghiệp tại HCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/) **cam kết chất lượng dịch vụ mình cung cấp bạn hoàn toàn có quyền yêu cầu thay đổi nhân sự khi nhân viên không hoàn thành tốt nhiệm vụ hoặc bạn không hoàn toàn tin tưởng vào năng lực làm việc của nhân viên bảo vệ.
+Bạn sẽ bắt đầu nhận thấy làm thế nào mà **Công ty bảo vệ chuyên nghiệp tại HCM**cam kết chất lượng dịch vụ mình cung cấp bạn hoàn toàn có quyền yêu cầu thay đổi nhân sự khi nhân viên không hoàn thành tốt nhiệm vụ hoặc bạn không hoàn toàn tin tưởng vào năng lực làm việc của nhân viên bảo vệ.
 
 Và trong lúc bạn đang suy nghĩ về việc chúng tôi xử lý nhanh chóng và điều động nhân sự mới thay thế trong thời gian 24h đồng hồ.
 
@@ -28,8 +28,7 @@ Bạn hoàn toàn yên tâm chất lượng dịch vụ công ty chúng tôi cun
 
 Từng chút từng chút một, bạn sẽ nhận thấy điều tuyệt vời hơn là công ty chúng tôi hoàn toàn chịu trách nhiệm khi có sự cố xảy ra. Bạn không có nghĩa vụ trách nhiệm liên quan khi mất mát tài sản. Tất cả những chi phí, thiệt hại công ty chúng tôi lên kế hoạch xem xét đền bù trong thời gian sớm nhất 30 ngày kể từ khi sự cố xảy ra.
 
-![](http://i.imgur.com/gqDWMv0.png)
 
 Chẳng phải sẽ rất tuyệt nếu như với giá thuê là 13tr / vị trí /24h chúng ta hoàn toàn có thể hợp tác tốt với nhau được.
 
-Nếu bạn đã sẵn sàng ………ngoài sức tưởng tượng hãy liên hệ ngay với **[Công ty bảo vệ an ninh HCM](https://www.facebook.com/congtybaovedichvuanninh/)** còn nữa vâng chúng tôi còn chia sẻ với bạn nhiều điều nữa.
+Nếu bạn đã sẵn sàng ………ngoài sức tưởng tượng hãy liên hệ ngay với **Công ty bảo vệ an ninh HCM** còn nữa vâng chúng tôi còn chia sẻ với bạn nhiều điều nữa.
