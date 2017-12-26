@@ -6,7 +6,7 @@ Bạn không tin tưởng vào bảng báo giá hiện nay ?
 Và bạn cần bảng báo giá cạnh tranh ngay bây giờ ?
 
 
-**Dịch vụ bảo vệ ngày và đêm** hiểu thông tin tràn ngập trên internet hiện nay vậy làm thế nào để sàng lọc được thông tin hữu ích, có nhiều giá trị để đưa bạn đến quyết định đúng đắn.
+chúng tôi là **Dịch vụ bảo vệ ngày và đêm** hiểu thông tin tràn ngập trên internet hiện nay vậy làm thế nào để sàng lọc được thông tin hữu ích, có nhiều giá trị để đưa bạn đến quyết định đúng đắn.
 
 ![](http://i.imgur.com/1lT9cMh.jpg)
 
