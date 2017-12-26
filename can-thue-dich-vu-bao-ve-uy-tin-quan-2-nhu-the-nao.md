@@ -1,4 +1,4 @@
-Bạn có thấy rằng **[bảo vệ ngày đêm HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** được nhiều đơn vị đánh giá là chất lượng dịch vụ bảo vệ hoàn toàn tốt. nhân viên tư vấn nhiệt tình, khảo sát thực tế mục tiêu nhanh, triển khai nhân sự tại mục tiêu ngay.
+Bạn có thấy rằng **bảo vệ ngày đêm HCM** được nhiều đơn vị đánh giá là chất lượng dịch vụ bảo vệ hoàn toàn tốt. nhân viên tư vấn nhiệt tình, khảo sát thực tế mục tiêu nhanh, triển khai nhân sự tại mục tiêu ngay.
 
 ![](http://i.imgur.com/dbRsslE.jpg)
 
@@ -19,7 +19,7 @@ Và bạn càng lúc càng chăm chú hơn bạn hoàn toàn bất ngờ vì t�
 
 Chẳng phải sẽ rất tuyệt nếu như ngay trong sáng hôm sau bạn nhận được email từ chúng tôi nội dung email đánh giá tổng thể những yếu tố tác động hoặc những ảnh hưởng tới quá trình bảo vệ trực an ninh tại đơn vị.
 
-Bây giờ **[Công ty bảo vệ chuyên nghiệp HCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** muốn giúp bạn trải nghiệm cảm giác bảng đánh giá chi tiết tổng thể là do toàn bộ các phòng ban, ban lãnh đạo, ban cố vấn cùng thảo luận,bàn bạc đưa ra quyết định phù hợp nhất. Bạn có thể thông báo để chúng tôi điều chỉnh lại mục đích đảm bảo tốt nhất an ninh, an toàn tại đơn vị bạn.
+Bây giờ **Công ty bảo vệ chuyên nghiệp HCM** muốn giúp bạn trải nghiệm cảm giác bảng đánh giá chi tiết tổng thể là do toàn bộ các phòng ban, ban lãnh đạo, ban cố vấn cùng thảo luận,bàn bạc đưa ra quyết định phù hợp nhất. Bạn có thể thông báo để chúng tôi điều chỉnh lại mục đích đảm bảo tốt nhất an ninh, an toàn tại đơn vị bạn.
 
 Ok. Trong khi bạn đang đọc từng câu từng chữ của bài viết này bạn không còn điều gì thắc mắc hay bổ sung thì phòng nhân sự triển khai nhân viên xuống nhận mục tiêu ngay trong buổi chiều.
 
@@ -27,11 +27,9 @@ Bạn sẽ bắt đầu nhận thấy làm thế nào mà bạn hoàn toàn yên
 
 + Bạn sẽ rất quan tâm đến bạn hoàn toàn có quyền yêu cầu thay đổi nhân sự khi nhân viên không hoàn toàn phù hợp, không hoàn thành trách nhiệm được giao. Phòng nhân sự điều chuyển nhân viên khác thay thế ngay trong 24h.
 
-![](http://i.imgur.com/nJyjMjG.jpg)
-
 + Và trong lúc bạn đang suy nghĩ về có quyền yêu cầu bồi thường thiệt hại khi sự cố xảy ra, hoặc bạn không phải chịu bất cứ trách nhiệm nào khác khi xảy ra mất tài sản của khách hàng….v….v 
 
-**[Công ty bảo vệ an ninh](https://www.facebook.com/congtybaovedichvuanninh/)** chịu hoàn toàn trách nhiệm, và sẵn sàng bồi thường khi sự cố xảy ra. Thời gian bồi thường không quá 30 ngày kể từ ngày xảy ra sự cố.
+**Công ty bảo vệ an ninh** chịu hoàn toàn trách nhiệm, và sẵn sàng bồi thường khi sự cố xảy ra. Thời gian bồi thường không quá 30 ngày kể từ ngày xảy ra sự cố.
 
 Từng chút từng chút một, bạn sẽ nhận thấy hiện nay có nhiều khách hàng tin tưởng ủng hộ, đồng hành cùng chúng tôi.
 Còn bạn thì sao ? Sẽ thế nào nếu bạn liên hệ ngay với chúng tôi để nhận thêm nhiều ưu đãi.
