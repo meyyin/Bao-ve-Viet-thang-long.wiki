@@ -20,7 +20,7 @@ Bạn không mất chi phí quá nhiều để mua và chi trả lương thưở
 
 Bạn không phải đau đầu quản lý, điều hành nhân sự.
 
-Bạn sẽ bắt đầu nhận thấy làm thế nào mà **Công ty bảo vệ chuyên nghiệp tại HCM**cam kết chất lượng dịch vụ mình cung cấp bạn hoàn toàn có quyền yêu cầu thay đổi nhân sự khi nhân viên không hoàn thành tốt nhiệm vụ hoặc bạn không hoàn toàn tin tưởng vào năng lực làm việc của nhân viên bảo vệ.
+Bạn sẽ bắt đầu nhận thấy làm thế nào mà **Công ty bảo vệ chuyên nghiệp tại HCM** cam kết chất lượng dịch vụ mình cung cấp bạn hoàn toàn có quyền yêu cầu thay đổi nhân sự khi nhân viên không hoàn thành tốt nhiệm vụ hoặc bạn không hoàn toàn tin tưởng vào năng lực làm việc của nhân viên bảo vệ.
 
 Và trong lúc bạn đang suy nghĩ về việc chúng tôi xử lý nhanh chóng và điều động nhân sự mới thay thế trong thời gian 24h đồng hồ.
 
